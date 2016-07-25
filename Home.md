@@ -2,7 +2,8 @@ Creating Code Coverage Reports for Unit Tests With the JaCoCo Maven Plugin
 
 add this in pom file
 
-`    <build>
+```
+    <build>
         <plugins>
 			<plugin>
 				<groupId>org.jacoco</groupId>
@@ -59,4 +60,5 @@ add this in pom file
 				</configuration>
 			</plugin>
         </plugins>
-    </build>`
+    </build>
+```
