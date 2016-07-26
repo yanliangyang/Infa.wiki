@@ -1,6 +1,9 @@
 Creating Code Coverage Reports for Unit Tests With the JaCoCo Maven Plugin
 
-add this in pom file
+Add this in pom file.
+if u have same node in your xml file,merge it.
+if u have pom files in different folder,child pom will inherit parent pom.
+if child pom have same node, merge it in parent pom and delete it in child pom.
 
 ```
 <build>
