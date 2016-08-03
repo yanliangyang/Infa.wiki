@@ -9,7 +9,6 @@ Do：
 sonar.projectName=YYL::ALL
 sonar.projectVersion=1.0
 sonar.sources=.
-sonar.sources=src/main/java
 sonar.java.binaries=target/classes
 sonar.jacoco.reportPath=target/coverage-reports/jacoco-ut.exec
 sonar.jacoco.itReportPath=target/coverage-reports/jacoco-it.exec
