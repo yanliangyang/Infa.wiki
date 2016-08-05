@@ -1,8 +1,8 @@
-##### Requirement：
+#####** Requirement：**
 ###### 1、Jenkins、SonarQube Installed
 ###### 2、SonarQube jenkins plugin installed
 
-##### Do：
+##### **Do：**
 ###### 1、 add build step "Execute SonarQube Scanner"
 ![add sonarqube scanner step](https://github.com/yanliangyang/Infa/blob/master/image/2016-08-03_151326.png)
 
@@ -17,6 +17,6 @@ sonar.jacoco.itReportPath=target/coverage-reports/jacoco-it.exec
 </code></pre>
 ###### *3、if u want know what the Parameters mean, pls see* [Analysis+Parameters](http://docs.sonarqube.org/display/SONAR/Analysis+Parameters "Analysis+Parameters").
 
-##### Result:
+##### **Result:**
 ###### 1、It will show the UT and IT Coverage Report on Sonarqube
 ![sonarqube show ut and it coverage report](https://github.com/yanliangyang/Infa/blob/master/image/2016-08-05_155733.png) 
