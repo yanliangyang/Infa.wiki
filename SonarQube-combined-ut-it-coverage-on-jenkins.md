@@ -1,4 +1,4 @@
-#####** Requirement：**
+#####**Requirement：**
 ###### 1、Jenkins、SonarQube Installed
 ###### 2、SonarQube jenkins plugin installed
 
